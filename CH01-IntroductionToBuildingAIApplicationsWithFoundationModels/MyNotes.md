@@ -1,4 +1,4 @@
-# Chapter 1. Introductopn to Building AI Applications with Foundation Models
+# Chapter 1. Introduction to Building AI Applications with Foundation Models
 
 Training LLMs require data, compute resources, and specialized talent that only a few organizations can afford. 
 
@@ -47,10 +47,33 @@ A model's size is typically measured by its number of parameters. A *parameter* 
 
 *Why do larger models need more data?* Larger models have more capacity to learn, and, therefore, would need more training data to maximize their performance. You can train a large model on a small dataset too, but it'd be a waste of compute.
 
+---
+
 ### From Large Language Models to Foundation Models
 
-*Foundation models*: Models that can process more data modalities like images, videos, etc. like Gemini and GPT-4V. 
+*Foundation models*: They can be built upon for different needs like Gemini and GPT-4V. 
 
 *Multimodal model*: A model that can work with more than one data modality. A generative multimodal model is also called a large multimodal model (LMM).
 
-page 47
+*Embedding models*: They are vectors that aim to capture the meanings of the original data.
+
+3 common AI engineering techniques that you can use to adapt a model to your needs: Prompt engineering, RAG, finetuning.
+
+*Prompt engineering*: Crafting detailed instructions with examples of the desirable product descriptions.
+
+*Retrieval-augmented generation (RAG)*: Using a database to supplement the instructions.
+
+---
+
+### From Foundation Models to AI Engineering
+
+Factors for the rapid growth of AI engineering:
+1. General-purpose AI capabilities
+2. Increased AI investments
+3. Low entrance barrier to building AI applications
+
+## Foundation Model Use Cases
+
+46
+
+68
