@@ -72,8 +72,115 @@ Factors for the rapid growth of AI engineering:
 2. Increased AI investments
 3. Low entrance barrier to building AI applications
 
-## Foundation Model Use Cases
+## Planning AI Applications
 
-46
+### Use Case Evaluation
 
-68
+*Why do you want to build this application?* The decision is often a response to risks and opportunities.
+
+A few levels of risks, ordered from high to low:
+1. *If you don't do this, competitors with AI can make you obsolete.* More common for businesses involving document processing and information aggregation. Also common for creative work such as advertising, web design and image production.
+
+2. *If you don't do this, you'll miss opportunities to boost profits and productivity.* AI can customize user experience, help with internal communication, market research, and competitor tracking.
+
+3. *You're unsure where AI will fit into your business yet, but you don't want to be left behind.* If you can afford it you should invest resources into understanding how a new technology can impact your business.
+
+Once you found a reason to develope this use case, you might consider whether you have to build it yourself.
+- If AI poses an existential threat to your business → do it in-house.
+- If it is used to boost profits → you may have buy options that can save you time and money while giving you better performance.
+
+---
+
+#### The role of AI and humans in the application
+
+3 different ways AI can be used in a product:
+
+1. *Critical or complementary*: If an app can still work without AI. The more critical AI is to the application, the more accurate and reliable the AI part has to be.
+
+2. *Reactive or proactive*: A reactive feature shows its responses in reaction to users' requests or specific actions so they usually, but not always, need to happen fast. A proactive feature shows its responses when there's an opportunity for it. They can be precomputed and shown opportunistically.
+
+3. *Dynamic or static*: Dynamic features are updated continually with user feedback, whereas static features are updated periodically.
+
+*Human-in-the-loop*: Involving humans in AI's decision-making processes.
+
+---
+
+#### AI product defensibility
+
+In AI, there are generally three types of competitive advantages: technology, data, and distribution.
+
+---
+
+### Setting Expectations
+
+The next step is to figure out what success looks like. Use latency metrics and cost metrics.
+
+---
+
+### Milestone Planning
+
+Now you need a plan to achieve these goals. The stronger the off-the-shelf models, the less work you'll have to do.
+
+---
+
+### Maintenance
+
+Maintenance of an AI product has the added challenge of AI's fast pace of change.
+
+Many changes are good. The limitations of many models are being addressed. 
+
+However, even these good changes can cause friction in your workflows. You'll have to constantly be on your gaurd and run a cost-benefit analysis of each technology investment.
+
+Some changes are easier to adapt to like converging to the same API.
+
+Some changes are harder to adapt to like compute availability.
+
+Some changes can be fatal. If you build your product on top of a model trained using other people's data, can you be certain that your product's IP will always belong to you?
+
+## The AI Engineering Stack
+
+To best understand AI engineering and how it differs from traditional ML engineering, the following section breaks down different layers of the AI application building process.
+
+### Three Lyers of the AI Stack
+
+There are three layers to any AI application stack. When developing an AI application, you'll likely start from the top layer and move down as needed:
+
+1. *Application development* It involves providing a model with good prompts and necessary context.
+
+2. *Model development* This layer provides tooling for developing models, including frameworks for modeling, training, finetuning, and inference optimization.
+
+3. *Infrastructure* It includes tooling for model serving, managing data and compute, and monitoring.
+
+---
+
+### AI Engineering vs. ML Engineering
+
+At a high level, it differs in 3 major ways:
+1. AI engineering focuses less on modeling and training, and more on model adaptation.
+2. AI engineering works with models that are bigger and consume more compute resources.
+3. AI engineering works with models that can produce open-ended outputs which are harder to evaluate.
+
+Model adaptation techniques can be divided into two categories, depending on whether they require updating model weights.
+1. *Prompt-based techniques* which adapt a model by giving it instructions and context instead of changing the model itself. It might not be enough for complex tasks or applications with strict performance requirements.
+2. *Finetuning* requires updating model weights.
+
+---
+
+#### Model development
+
+It has 3 main responsibilities:
+
+1. *Modeling and training* Developing ML models requires specialized ML knowledge like different types of ML algorithms, etc. Although with the availability of foundation models, ML knowledge is no longer a must-have for building AI applications.
+
+2. *Dataset engineering*
+
+3. *Inference optimization*
+
+
+*Pre-training* refers to training a model from scratch. Takes a long time and a small mistake can incure a significant financial loss.
+
+*Finetuning* means continuing to train a previously trained model. Requires fewer resources.
+
+*Post-training* and finetuning are the same and can be used interchangeably. It's usually post-training when it's done by the model developers and finetuning when it's done by application developers.
+
+If you teach a model what to do via the context input into the model, you're doing prompt engineering, not training.
