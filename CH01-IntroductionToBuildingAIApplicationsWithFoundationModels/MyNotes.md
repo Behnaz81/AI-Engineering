@@ -164,23 +164,68 @@ Model adaptation techniques can be divided into two categories, depending on whe
 1. *Prompt-based techniques* which adapt a model by giving it instructions and context instead of changing the model itself. It might not be enough for complex tasks or applications with strict performance requirements.
 2. *Finetuning* requires updating model weights.
 
+Let's see how each application development layer has changed with AI engineering.
+
 ---
 
 #### Model development
 
-It has 3 main responsibilities:
+Model development is the layer most commonly associated with traditional ML engineering. It has 3 main responsibilities:
 
 1. *Modeling and training* Developing ML models requires specialized ML knowledge like different types of ML algorithms, etc. Although with the availability of foundation models, ML knowledge is no longer a must-have for building AI applications.
 
-2. *Dataset engineering*
+    *Pre-training* refers to training a model from scratch. Takes a long time and a small mistake can incure a significant financial loss.
 
-3. *Inference optimization*
+    *Finetuning* means continuing to train a previously trained model. Requires fewer resources.
 
+    *Post-training* and finetuning are the same and can be used interchangeably. It's usually post-training when it's done by the model developers and finetuning when it's done by application developers.
 
-*Pre-training* refers to training a model from scratch. Takes a long time and a small mistake can incure a significant financial loss.
+    If you teach a model what to do via the context input into the model, you're doing prompt engineering, not training.
 
-*Finetuning* means continuing to train a previously trained model. Requires fewer resources.
+2. *Dataset engineering* refers to curating, generating, and annotating the data needed for training and adapting AI models. 
 
-*Post-training* and finetuning are the same and can be used interchangeably. It's usually post-training when it's done by the model developers and finetuning when it's done by application developers.
+    In traditional ML engineering, most cases are close-ended--a model's output can be among predefined values. Foundationa models, however, are open-ended. So data annotations is a much bigger challenge for AI engineering.
 
-If you teach a model what to do via the context input into the model, you're doing prompt engineering, not training.
+    ML engineering works more with tabular data, whereas foundation models work with unstructured data.
+
+    How much data you need in each technique:
+
+    Training a model from scratch > finetuning > prompt engineering
+
+3. *Inference optimization* means making models faster and cheaper. 
+
+---
+
+#### Application development
+
+With traditional ML engineering the model quality was a differentiation. With foundation models differentiation must be gained throught the application development process.
+
+The application development layer consists of these responsibilites:
+
+1. *Evaluation* is needed to select models, to benchmark progress, to determine whether an application is ready for deployment. 
+
+    The challenges of evaluating foundation models arise from their open-ended nature and expanded capabilities.
+
+    Also a system that performs poorly with one technique might perform much better with another and this also makes evaluation harder.
+
+2. *Prompt engineering* is about getting AI models to express the desirable behaviors from the input alone, without changing the model weights.
+
+    For complex task with long context, you might also need to provide the model with a memory management system so that the model can keep track of its history.
+
+3. *AI interface* means creating an interface for end users to interact with your AI application.
+
+    You can serve your AI applications as standalone products or embed them into other products, including products developed by other people.
+
+---
+
+### AI Engineering vs. Full-Stack Engineering
+
+The increased emphasis on application development, especially on interfaces, brings AI engineering closer to full-stack development. 
+
+An advantage that full-stack engineers have over traditional ML engineers is their ability to quickly turn ideas into deoms, get feedback, and iterate.
+
+**ML Engineering**: Data → Model → Product
+
+**AI Engineering**: Product → Data → Model
+
+In traditional ML engineering, model development and product development are often disjointed processes. However, with foundation models, AI engineers tend to be much more involved in building the product.
